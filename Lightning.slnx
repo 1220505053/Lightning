@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lightning/Lightning.vcxproj" Id="2581de2e-7f63-4057-a2fd-4e29c2e09b63" />
+</Solution>
